@@ -1,20 +1,20 @@
 {
-  "name": "tpu_info",
-  "package": "tpu-info",
-  "version": "1.0.0",
-  "title": "مكتبة tpu_info — مكتبة tpu_info للغة APL للغة APL",
-  "description": "مكتبة tpu_info للغة APL. كلمات عربية للغة APL تلف حزمة tpu_info.",
-  "entry": "tpu_info_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "tpu-info"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "tpu_info"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-tpu_info"
+ "name": "tpu_info",
+ "package": "tpu-info",
+ "version": "1.0.0",
+ "title": "مكتبة tpu_info للغة APL",
+ "description": "مكتبة tpu_info للغة APL. كلمات عربية للغة APL تلف حزمة tpu_info.",
+ "entry": "tpu_info_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "tpu-info"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "tpu_info"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-tpu_info"
 }
